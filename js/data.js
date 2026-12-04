@@ -51,7 +51,7 @@ const NOTIONS = [
   { id: "C3", titre: "Tout, toute, tous, toutes", priorite: 2 },
   { id: "C4", titre: "Même, quelque, quel que", priorite: 2 },
   { id: "C5", titre: "Adjectifs de couleur et composés", priorite: 3 },
-  { id: "C6", titre: "Demi, nu, possible", priorite: 3 },
+  { id: "C6", titre: "Demi, possible", priorite: 3 },
   { id: "C7", titre: "Vingt, cent, mille", priorite: 3 },
 
   { id: "D1", titre: "-é, -er, -ez, -ait", priorite: 1 },
@@ -67,7 +67,7 @@ const NOTIONS = [
   { id: "E3", titre: "Si + imparfait → conditionnel", priorite: 1 },
   { id: "E4", titre: "Conditionnel de politesse", priorite: 2 },
   { id: "E5", titre: "Concordance des temps", priorite: 3 },
-  { id: "E6", titre: "Espérer, penser, croire : indicatif ou subjonctif", priorite: 2 }
+  { id: "E6", titre: "Espérer ou souhaiter : indicatif ou subjonctif", priorite: 2 }
 ];
 
 const EXERCICES = [
@@ -578,5 +578,996 @@ const EXERCICES = [
     choix: ["fait", "ferait", "faisait"], reponses: ["fait"],
     regle: "Condition possible dans le futur : « si » + présent, puis futur (« se tiendra »). L'imparfait n'est employé qu'avec un conditionnel.",
     source: SOURCES.BC
+  },
+
+  /* ===== A5 — Verbes pronominaux ===== */
+  {
+    id: "A5-01", notion: "A5",
+    phrase: "Elles se sont ___ à 9 heures.", verbe: "réunir",
+    choix: ["réuni", "réunis", "réunie", "réunies"], reponses: ["réunies"],
+    regle: "Elles ont réuni qui ? « se », c'est-à-dire elles-mêmes. Le pronom est complément d'objet direct et placé avant : accord au féminin pluriel.",
+    source: SOURCES.BG
+  },
+  {
+    id: "A5-02", notion: "A5",
+    phrase: "Elles se sont ___ au téléphone.", verbe: "parler",
+    choix: ["parlé", "parlés", "parlée", "parlées"], reponses: ["parlé"],
+    regle: "On parle À quelqu'un : « se » est complément d'objet indirect. Pas de complément direct placé avant, donc pas d'accord.",
+    piege: "Même chose pour se téléphoner, se succéder, se plaire, se nuire, se sourire : participe invariable.",
+    source: SOURCES.BG
+  },
+  {
+    id: "A5-03", notion: "A5",
+    phrase: "Les deux directrices se sont ___ de la séance.", verbe: "absenter",
+    choix: ["absenté", "absentés", "absentée", "absentées"], reponses: ["absentées"],
+    regle: "« S'absenter » n'existe qu'à la forme pronominale : le participe s'accorde avec le sujet (féminin pluriel).",
+    piege: "Même règle pour s'évanouir, se souvenir, s'enfuir, s'en aller…",
+    source: SOURCES.BG
+  },
+  {
+    id: "A5-04", notion: "A5",
+    phrase: "Elle s'est ___ compte de son erreur.", verbe: "rendre",
+    choix: ["rendu", "rendue"], reponses: ["rendu"],
+    regle: "« Se rendre compte » : le participe reste invariable. Le complément direct est « compte », placé après ; « se » est complément indirect.",
+    piege: "« Elle s'est rendue compte » est une faute très répandue.",
+    source: SOURCES.GR
+  },
+  {
+    id: "A5-05", notion: "A5",
+    phrase: "Ils se sont ___ la parole tour à tour.", verbe: "donner",
+    choix: ["donné", "donnés"], reponses: ["donné"],
+    regle: "Ils ont donné quoi ? « la parole », placée après. « Se » signifie « à eux-mêmes » (complément indirect) : pas d'accord.",
+    source: SOURCES.BG
+  },
+  {
+    id: "A5-06", notion: "A5",
+    phrase: "Les réunions se sont ___ toute la journée.", verbe: "succéder",
+    choix: ["succédé", "succédées"], reponses: ["succédé"],
+    regle: "On succède À quelque chose : « se » est complément indirect. « Se succéder » a donc un participe invariable.",
+    source: SOURCES.GR
+  },
+
+  /* ===== A6 — Participe passé suivi d'un infinitif ===== */
+  {
+    id: "A6-01", notion: "A6",
+    phrase: "Les intervenants que j'ai ___ parler étaient passionnants.", verbe: "entendre",
+    choix: ["entendu", "entendus"], reponses: ["entendus"],
+    regle: "Ce sont les intervenants qui parlent : le complément placé avant fait l'action de l'infinitif, donc le participe s'accorde.",
+    piege: "Test : « j'ai entendu les intervenants parlant » a un sens → accord.",
+    source: SOURCES.GR
+  },
+  {
+    id: "A6-02", notion: "A6",
+    phrase: "Les factures que j'ai ___ envoyer par la comptabilité sont parties.", verbe: "faire",
+    choix: ["fait", "faites"], reponses: ["fait"],
+    regle: "« Fait » suivi d'un infinitif est toujours invariable.",
+    source: SOURCES.GR
+  },
+  {
+    id: "A6-03", notion: "A6",
+    phrase: "La candidate que nous avons ___ venir est arrivée.", verbe: "voir",
+    choix: ["vu", "vue"], reponses: ["vue"],
+    regle: "C'est la candidate qui vient : le complément placé avant fait l'action de l'infinitif, le participe s'accorde (féminin singulier).",
+    source: SOURCES.GR
+  },
+  {
+    id: "A6-04", notion: "A6",
+    phrase: "La salle que nous avons ___ rénover est prête.", verbe: "faire",
+    choix: ["fait", "faite"], reponses: ["fait"],
+    regle: "« Fait » suivi d'un infinitif reste invariable, quel que soit le complément placé avant.",
+    source: SOURCES.GR
+  },
+  {
+    id: "A6-05", notion: "A6",
+    phrase: "Les clients que j'ai ___ partir semblaient satisfaits.", verbe: "voir",
+    choix: ["vu", "vus"], reponses: ["vus"],
+    regle: "Ce sont les clients qui partent : le complément placé avant fait l'action de l'infinitif, donc accord au masculin pluriel.",
+    source: SOURCES.GR
+  },
+  {
+    id: "A6-06", notion: "A6",
+    phrase: "Les rapports qu'il a ___ lire étaient trop longs.", verbe: "vouloir",
+    choix: ["voulu", "voulus"], reponses: ["voulu"],
+    regle: "Les rapports ne « veulent » pas : ils sont lus. « Que » est complément de « lire », pas de « voulu », donc le participe reste invariable.",
+    source: SOURCES.GR
+  },
+
+  /* ===== A7 — Participe passé avec « en » ===== */
+  {
+    id: "A7-01", notion: "A7",
+    phrase: "Des offres, nous en avons ___ trois.", verbe: "recevoir",
+    choix: ["reçu", "reçues"], reponses: ["reçu"],
+    regle: "Quand le complément placé avant est le pronom « en », la règle de référence est l'invariabilité du participe.",
+    source: SOURCES.BG
+  },
+  {
+    id: "A7-02", notion: "A7",
+    phrase: "Des réunions, j'en ai ___ plusieurs cette semaine.", verbe: "organiser",
+    choix: ["organisé", "organisées"], reponses: ["organisé"],
+    regle: "Avec « en » placé avant, le participe passé reste invariable.",
+    source: SOURCES.BG
+  },
+  {
+    id: "A7-03", notion: "A7",
+    phrase: "Des clientes satisfaites, nous en avons ___ beaucoup.", verbe: "rencontrer",
+    choix: ["rencontré", "rencontrées"], reponses: ["rencontré"],
+    regle: "« En » est neutre (il signifie « de cela ») : le participe reste invariable.",
+    source: SOURCES.BG
+  },
+  {
+    id: "A7-04", notion: "A7",
+    phrase: "Des propositions ? Il en a ___.", verbe: "faire",
+    choix: ["fait", "faites"], reponses: ["fait"],
+    regle: "Avec « en » comme complément placé avant, le participe passé reste invariable.",
+    source: SOURCES.BG
+  },
+  {
+    id: "A7-05", notion: "A7",
+    phrase: "Les propositions qu'il a ___ sont pertinentes.", verbe: "faire",
+    choix: ["fait", "faites"], reponses: ["faites"],
+    regle: "Pas de « en » ici : le complément placé avant est « que », mis pour « les propositions ». Accord au féminin pluriel.",
+    piege: "Compare avec « Il en a fait » : c'est la présence de « en » qui rend le participe invariable.",
+    source: SOURCES.BG
+  },
+  {
+    id: "A7-06", notion: "A7",
+    phrase: "Des fautes, tu en as ___ moins que la dernière fois.", verbe: "faire",
+    choix: ["fait", "faites"], reponses: ["fait"],
+    regle: "Avec « en » placé avant, le participe passé reste invariable.",
+    source: SOURCES.BG
+  },
+
+  /* ===== A8 — Verbes impersonnels, coûté, duré… ===== */
+  {
+    id: "A8-01", notion: "A8",
+    phrase: "Les efforts qu'il a ___ ont été récompensés.", verbe: "falloir",
+    choix: ["fallu", "fallus"], reponses: ["fallu"],
+    regle: "Le participe passé d'un verbe impersonnel (il faut, il y a, il fait…) est toujours invariable.",
+    source: SOURCES.BG
+  },
+  {
+    id: "A8-02", notion: "A8",
+    phrase: "Les fortes chaleurs qu'il a ___ ont ralenti le chantier.", verbe: "faire",
+    choix: ["fait", "faites"], reponses: ["fait"],
+    regle: "« Il a fait chaud » : « faire » est ici impersonnel, son participe reste invariable.",
+    source: SOURCES.BG
+  },
+  {
+    id: "A8-03", notion: "A8",
+    phrase: "Les trois heures que la réunion a ___ m'ont paru longues.", verbe: "durer",
+    choix: ["duré", "durées"], reponses: ["duré"],
+    regle: "« Trois heures » indique une durée, pas un complément d'objet direct : le participe reste invariable.",
+    piege: "Test : on peut dire « pendant combien de temps ? » → complément de mesure, pas d'accord.",
+    source: SOURCES.BG
+  },
+  {
+    id: "A8-04", notion: "A8",
+    phrase: "Les 500 euros que ce logiciel a ___ sont déjà amortis.", verbe: "coûter",
+    choix: ["coûté", "coûtés"], reponses: ["coûté"],
+    regle: "Au sens propre (un prix), « coûter » est suivi d'un complément de mesure, pas d'un complément d'objet : participe invariable.",
+    source: SOURCES.BG
+  },
+  {
+    id: "A8-05", notion: "A8",
+    phrase: "Les efforts que ce projet m'a ___ sont considérables.", verbe: "coûter",
+    choix: ["coûté", "coûtés"], reponses: ["coûtés"],
+    regle: "Au sens figuré (« causer, demander »), « coûter » a un vrai complément d'objet direct : « que » (les efforts), placé avant. Accord.",
+    piege: "Même verbe, deux règles : « les 500 euros qu'il a coûté » mais « les efforts qu'il m'a coûtés ».",
+    source: SOURCES.GR
+  },
+  {
+    id: "A8-06", notion: "A8",
+    phrase: "Les risques qu'il a ___ ont été mesurés.", verbe: "courir",
+    choix: ["couru", "courus"], reponses: ["courus"],
+    regle: "« Courir un risque » : le risque est un complément d'objet direct, placé avant (« que ») : accord au masculin pluriel.",
+    source: SOURCES.GR
+  },
+
+  /* ===== B3 — Sujet inversé ===== */
+  {
+    id: "B3-01", notion: "B3",
+    phrase: "Vous trouverez ci-joint les pièces que ___ nos services.", verbe: "demander (présent)",
+    choix: ["demande", "demandent"], reponses: ["demandent"],
+    regle: "Le sujet est placé après le verbe : qui demande ? « nos services » (pluriel).",
+    piege: "Remets la phrase dans l'ordre : « nos services demandent les pièces ».",
+    source: SOURCES.BG
+  },
+  {
+    id: "B3-02", notion: "B3",
+    phrase: "Dans ce dossier ___ toutes les informations utiles.", verbe: "figurer (présent)",
+    choix: ["figure", "figurent"], reponses: ["figurent"],
+    regle: "Qu'est-ce qui figure ? « toutes les informations utiles », sujet inversé au pluriel.",
+    source: SOURCES.BG
+  },
+  {
+    id: "B3-03", notion: "B3",
+    phrase: "À cette réunion ___ les membres du comité.", verbe: "assister (présent)",
+    choix: ["assiste", "assistent"], reponses: ["assistent"],
+    regle: "Qui assiste ? « les membres du comité » : sujet inversé au pluriel.",
+    source: SOURCES.BG
+  },
+  {
+    id: "B3-04", notion: "B3",
+    phrase: "Où ___ les documents que je vous ai envoyés ?", verbe: "être (présent)",
+    choix: ["est", "sont"], reponses: ["sont"],
+    regle: "Dans cette question, le sujet « les documents » est placé après le verbe : pluriel.",
+    source: SOURCES.BG
+  },
+  {
+    id: "B3-05", notion: "B3",
+    phrase: "Que ___ les clients de cette nouvelle offre ?", verbe: "penser (présent)",
+    choix: ["pense", "pensent"], reponses: ["pensent"],
+    regle: "Qui pense ? « les clients », sujet inversé au pluriel.",
+    source: SOURCES.BG
+  },
+  {
+    id: "B3-06", notion: "B3",
+    phrase: "Tel est l'avis que ___ les experts.", verbe: "donner (présent)",
+    choix: ["donne", "donnent"], reponses: ["donnent"],
+    regle: "Qui donne l'avis ? « les experts », sujet inversé au pluriel.",
+    piege: "« L'avis » est singulier mais c'est le complément, pas le sujet.",
+    source: SOURCES.BG
+  },
+
+  /* ===== B4 — La plupart, la majorité de… ===== */
+  {
+    id: "B4-01", notion: "B4",
+    phrase: "La plupart des clients ___ répondu.", verbe: "avoir (présent)",
+    choix: ["a", "ont"], reponses: ["ont"],
+    regle: "Après « la plupart », le verbe se met au pluriel.",
+    source: SOURCES.AF
+  },
+  {
+    id: "B4-02", notion: "B4",
+    phrase: "Beaucoup de collaborateurs ___ en télétravail le vendredi.", verbe: "être (présent)",
+    choix: ["est", "sont"], reponses: ["sont"],
+    regle: "Après un adverbe de quantité (beaucoup de, peu de, trop de…), le verbe s'accorde avec le nom qui suit : « collaborateurs » (pluriel).",
+    source: SOURCES.GR
+  },
+  {
+    id: "B4-03", notion: "B4",
+    phrase: "La majorité des salariés ___ voté pour le projet.", verbe: "avoir (présent)",
+    choix: ["a", "ont"], reponses: ["a", "ont"],
+    regle: "Les deux sont corrects. Avec un nom collectif (la majorité, une partie, un groupe…), l'accord se fait soit avec le collectif (« a »), soit avec le complément (« ont »), selon ce qu'on veut souligner.",
+    source: SOURCES.GR
+  },
+  {
+    id: "B4-04", notion: "B4",
+    phrase: "Plus d'un collaborateur ___ signalé ce problème.", verbe: "avoir (présent)",
+    choix: ["a", "ont"], reponses: ["a"],
+    regle: "Après « plus d'un », le verbe reste au singulier, malgré le sens pluriel.",
+    piege: "À l'inverse, « moins de deux » est suivi du pluriel : « moins de deux candidats ont répondu ».",
+    source: SOURCES.GR
+  },
+  {
+    id: "B4-05", notion: "B4",
+    phrase: "Peu de candidats ___ retenus à ce stade.", verbe: "être (présent)",
+    choix: ["est", "sont"], reponses: ["sont"],
+    regle: "Après « peu de », le verbe s'accorde avec le nom qui suit : « candidats » (pluriel).",
+    source: SOURCES.GR
+  },
+  {
+    id: "B4-06", notion: "B4",
+    phrase: "Nous avons écrit aux participants : la plupart ___ déjà inscrits.", verbe: "être (présent)",
+    choix: ["est", "sont"], reponses: ["sont"],
+    regle: "Employé seul, « la plupart » entraîne aussi le pluriel.",
+    source: SOURCES.AF
+  },
+
+  /* ===== B5 — Plusieurs sujets, ainsi que, ni… ni ===== */
+  {
+    id: "B5-01", notion: "B5",
+    phrase: "Le contrat et l'annexe ___ signés.", verbe: "être (présent)",
+    choix: ["est", "sont"], reponses: ["sont"],
+    regle: "Deux sujets coordonnés par « et » : le verbe se met au pluriel.",
+    source: SOURCES.BG
+  },
+  {
+    id: "B5-02", notion: "B5",
+    phrase: "Le directeur, ainsi que son adjoint, ___ présent demain.", verbe: "être (futur)",
+    choix: ["sera", "seront"], reponses: ["sera"],
+    regle: "Entre virgules, « ainsi que » introduit une comparaison : le verbe s'accorde avec le premier sujet seulement (« le directeur »).",
+    source: SOURCES.GR
+  },
+  {
+    id: "B5-03", notion: "B5",
+    phrase: "Ni Paul ni moi ne ___ disponibles.", verbe: "être (présent)",
+    choix: ["suis", "sommes", "sont"], reponses: ["sommes"],
+    regle: "« Paul et moi » équivaut à « nous » : la 1ʳᵉ personne l'emporte, et « disponibles » impose le pluriel.",
+    source: SOURCES.GR
+  },
+  {
+    id: "B5-04", notion: "B5",
+    phrase: "Mon collègue et moi ___ d'accord.", verbe: "être (présent)",
+    choix: ["sont", "sommes", "suis"], reponses: ["sommes"],
+    regle: "« Mon collègue et moi » = « nous » : 1ʳᵉ personne du pluriel.",
+    source: SOURCES.BG
+  },
+  {
+    id: "B5-05", notion: "B5",
+    phrase: "Vous et votre équipe ___ invités au séminaire.", verbe: "être (présent)",
+    choix: ["êtes", "sont"], reponses: ["êtes"],
+    regle: "« Vous et votre équipe » = « vous » : la 2ᵉ personne l'emporte sur la 3ᵉ.",
+    source: SOURCES.BG
+  },
+  {
+    id: "B5-06", notion: "B5",
+    phrase: "L'un et l'autre ___ compétents.", verbe: "être (présent)",
+    choix: ["est", "sont"], reponses: ["sont"],
+    regle: "« L'un et l'autre » désigne deux personnes ; avec l'attribut pluriel « compétents », le verbe est au pluriel.",
+    source: SOURCES.GR
+  },
+
+  /* ===== C1 — Adjectif avec plusieurs noms ===== */
+  {
+    id: "C1-01", notion: "C1",
+    phrase: "Nous disposons d'un budget et d'une équipe ___.", verbe: "réduit",
+    choix: ["réduit", "réduite", "réduits", "réduites"], reponses: ["réduits"],
+    regle: "Un adjectif qui qualifie plusieurs noms se met au pluriel. Masculin + féminin → masculin pluriel.",
+    source: SOURCES.BG
+  },
+  {
+    id: "C1-02", notion: "C1",
+    phrase: "La directrice et son assistante sont ___.", verbe: "satisfait",
+    choix: ["satisfait", "satisfaite", "satisfaits", "satisfaites"], reponses: ["satisfaites"],
+    regle: "Deux noms féminins : l'adjectif se met au féminin pluriel.",
+    source: SOURCES.BG
+  },
+  {
+    id: "C1-03", notion: "C1",
+    phrase: "Ce trimestre, nous avons des résultats et des chiffres ___.", verbe: "encourageant",
+    choix: ["encourageant", "encourageants", "encourageantes"], reponses: ["encourageants"],
+    regle: "Deux noms masculins pluriels : l'adjectif se met au masculin pluriel.",
+    source: SOURCES.BG
+  },
+  {
+    id: "C1-04", notion: "C1",
+    phrase: "Elle a fait preuve d'une rigueur et d'une patience ___.", verbe: "exemplaire",
+    choix: ["exemplaire", "exemplaires"], reponses: ["exemplaires"],
+    regle: "L'adjectif qualifie les deux noms : pluriel.",
+    source: SOURCES.BG
+  },
+  {
+    id: "C1-05", notion: "C1",
+    phrase: "Nos clients apprécient un accueil et une écoute ___.", verbe: "attentif",
+    choix: ["attentif", "attentive", "attentifs", "attentives"], reponses: ["attentifs"],
+    regle: "Un nom masculin et un nom féminin : l'adjectif prend le masculin pluriel.",
+    piege: "Pour que ça sonne mieux, on place de préférence le nom masculin le plus près de l'adjectif : « une écoute et un accueil attentifs ».",
+    source: SOURCES.BG
+  },
+  {
+    id: "C1-06", notion: "C1",
+    phrase: "Elle maîtrise les langues anglaise et ___.", verbe: "allemand",
+    choix: ["allemande", "allemandes"], reponses: ["allemande"],
+    regle: "Chaque adjectif ne qualifie qu'une seule langue : il reste au singulier, même si le nom « langues » est au pluriel.",
+    source: SOURCES.GR
+  },
+
+  /* ===== C3 — Tout ===== */
+  {
+    id: "C3-01", notion: "C3",
+    phrase: "___ les équipes sont mobilisées.", verbe: "tout",
+    choix: ["Tout", "Toute", "Tous", "Toutes"], reponses: ["Toutes"],
+    regle: "Devant un nom, « tout » est un déterminant : il s'accorde avec le nom (« les équipes », féminin pluriel).",
+    source: SOURCES.BG
+  },
+  {
+    id: "C3-02", notion: "C3",
+    phrase: "Elle est ___ contente du résultat.", verbe: "tout",
+    choix: ["tout", "toute"], reponses: ["toute"],
+    regle: "« Tout » signifie ici « très, entièrement » : il est adverbe, donc invariable… sauf devant un adjectif féminin commençant par une consonne (ou un h aspiré), où il s'accorde par euphonie : « toute contente ».",
+    source: SOURCES.GR
+  },
+  {
+    id: "C3-03", notion: "C3",
+    phrase: "Elle est ___ étonnée de la décision.", verbe: "tout",
+    choix: ["tout", "toute"], reponses: ["tout"],
+    regle: "« Tout » adverbe (= très) reste invariable devant un adjectif féminin commençant par une voyelle : « tout étonnée ».",
+    piege: "Compare : « toute contente » (consonne) mais « tout étonnée » (voyelle).",
+    source: SOURCES.GR
+  },
+  {
+    id: "C3-04", notion: "C3",
+    phrase: "Je vous envoie le planning ___ les lundis.", verbe: "tout",
+    choix: ["tout", "tous", "toutes"], reponses: ["tous"],
+    regle: "Devant « les lundis » (masculin pluriel), « tout » est déterminant et s'accorde : « tous ».",
+    source: SOURCES.BG
+  },
+  {
+    id: "C3-05", notion: "C3",
+    phrase: "Les candidats ? Nous les avons ___ reçus.", verbe: "tout",
+    choix: ["tout", "tous"], reponses: ["tous"],
+    regle: "Ici « tous » est un pronom qui reprend « les candidats » : il s'accorde (masculin pluriel). Le « s » se prononce.",
+    source: SOURCES.BG
+  },
+  {
+    id: "C3-06", notion: "C3",
+    phrase: "La salle est ___ entière à votre disposition.", verbe: "tout",
+    choix: ["tout", "toute"], reponses: ["tout"],
+    regle: "« Tout » adverbe (= entièrement) devant un adjectif féminin commençant par une voyelle reste invariable : « tout entière ».",
+    piege: "« Toute entière » est une faute fréquente.",
+    source: SOURCES.AF
+  },
+
+  /* ===== C4 — Même, quelque, quel que ===== */
+  {
+    id: "C4-01", notion: "C4",
+    phrase: "___ soient vos remarques, nous en tiendrons compte.", verbe: "quel que / quelque",
+    choix: ["Quelles que", "Quels que", "Quelque", "Quelques"], reponses: ["Quelles que"],
+    regle: "Devant le verbe « être » au subjonctif, on écrit « quel que » en deux mots, accordé avec le sujet (« vos remarques », féminin pluriel).",
+    source: SOURCES.BG
+  },
+  {
+    id: "C4-02", notion: "C4",
+    phrase: "___ soit le résultat, nous poursuivrons.", verbe: "quel que / quelque",
+    choix: ["Quel que", "Quelle que", "Quelque"], reponses: ["Quel que"],
+    regle: "« Quel que » + subjonctif d'être, accordé avec le sujet « le résultat » (masculin singulier).",
+    source: SOURCES.BG
+  },
+  {
+    id: "C4-03", notion: "C4",
+    phrase: "Nous avons reçu ___ réclamations cette semaine.", verbe: "quelque",
+    choix: ["quelque", "quelques", "quel que"], reponses: ["quelques"],
+    regle: "Devant un nom, « quelque » (= un certain nombre de) est un déterminant en un mot qui s'accorde : « quelques réclamations ».",
+    source: SOURCES.BG
+  },
+  {
+    id: "C4-04", notion: "C4",
+    phrase: "Ce sont les ___ chiffres que l'an dernier.", verbe: "même",
+    choix: ["même", "mêmes"], reponses: ["mêmes"],
+    regle: "Placé entre le déterminant et le nom, « même » (= identique) est adjectif : il s'accorde.",
+    source: SOURCES.BG
+  },
+  {
+    id: "C4-05", notion: "C4",
+    phrase: "Ils ont ___ accepté de reporter la réunion.", verbe: "même",
+    choix: ["même", "mêmes"], reponses: ["même"],
+    regle: "« Même » signifie ici « aussi, jusqu'à » : il est adverbe, donc invariable.",
+    source: SOURCES.BG
+  },
+  {
+    id: "C4-06", notion: "C4",
+    phrase: "Elles ont vérifié les chiffres ___.", verbe: "elles + même",
+    choix: ["elle-même", "elles-même", "elles-mêmes"], reponses: ["elles-mêmes"],
+    regle: "Joint à un pronom par un trait d'union, « même » s'accorde avec lui : « elles-mêmes ».",
+    source: SOURCES.BG
+  },
+
+  /* ===== C5 — Adjectifs de couleur et composés ===== */
+  {
+    id: "C5-01", notion: "C5",
+    phrase: "Les chemises ___ sont pour les contrats.", verbe: "bleu",
+    choix: ["bleu", "bleus", "bleues"], reponses: ["bleues"],
+    regle: "Un adjectif de couleur simple s'accorde normalement : « les chemises bleues ».",
+    source: SOURCES.BG
+  },
+  {
+    id: "C5-02", notion: "C5",
+    phrase: "Rangez les dossiers ___ à gauche.", verbe: "orange",
+    choix: ["orange", "oranges"], reponses: ["orange"],
+    regle: "Quand la couleur vient d'un nom (une orange, un marron, une olive…), elle reste invariable : « des dossiers orange ».",
+    source: SOURCES.BG
+  },
+  {
+    id: "C5-03", notion: "C5",
+    phrase: "Les classeurs ___ contiennent les archives.", verbe: "marron",
+    choix: ["marron", "marrons"], reponses: ["marron"],
+    regle: "« Marron » est un nom employé comme couleur : invariable.",
+    source: SOURCES.BG
+  },
+  {
+    id: "C5-04", notion: "C5",
+    phrase: "Notez les urgences sur les fiches ___.", verbe: "rose",
+    choix: ["rose", "roses"], reponses: ["roses"],
+    regle: "Exception : rose, mauve, fauve, pourpre, écarlate et incarnat, bien que venant de noms, s'accordent : « des fiches roses ».",
+    source: SOURCES.BG
+  },
+  {
+    id: "C5-05", notion: "C5",
+    phrase: "Prenez les pochettes ___.", verbe: "bleu foncé",
+    choix: ["bleu foncé", "bleues foncées", "bleus foncés"], reponses: ["bleu foncé"],
+    regle: "Une couleur composée de deux mots (bleu foncé, vert clair, gris perle…) reste invariable.",
+    source: SOURCES.BG
+  },
+  {
+    id: "C5-06", notion: "C5",
+    phrase: "Les cases ___ sont à remplir.", verbe: "vert clair",
+    choix: ["vert clair", "vertes claires", "verts clairs"], reponses: ["vert clair"],
+    regle: "Couleur composée : invariable, « des cases vert clair ».",
+    source: SOURCES.BG
+  },
+
+  /* ===== C6 — Demi, nu, possible ===== */
+  {
+    id: "C6-01", notion: "C6",
+    phrase: "La réunion durera une ___-heure.", verbe: "demi",
+    choix: ["demi", "demie"], reponses: ["demi"],
+    regle: "Placé devant le nom et relié par un trait d'union, « demi » est invariable : « une demi-heure ».",
+    source: SOURCES.AF
+  },
+  {
+    id: "C6-02", notion: "C6",
+    phrase: "La formation a duré deux heures et ___.", verbe: "demi",
+    choix: ["demi", "demie", "demies"], reponses: ["demie"],
+    regle: "Placé après le nom, « demi » s'accorde en genre seulement (jamais au pluriel) : « heure » est féminin → « et demie ».",
+    source: SOURCES.AF
+  },
+  {
+    id: "C6-03", notion: "C6",
+    phrase: "Rendez-vous à midi et ___.", verbe: "demi",
+    choix: ["demi", "demie"], reponses: ["demi"],
+    regle: "« Midi » est masculin : « midi et demi ». (Mais « minuit et demi » aussi, et « une heure et demie ».)",
+    source: SOURCES.AF
+  },
+  {
+    id: "C6-04", notion: "C6",
+    phrase: "Prévoyez trois ___ de formation.", verbe: "demi-journée",
+    choix: ["demi-journées", "demies-journées", "demi-journée"], reponses: ["demi-journées"],
+    regle: "« Demi » reste invariable devant le nom ; seul le nom prend la marque du pluriel : « trois demi-journées ».",
+    source: SOURCES.AF
+  },
+  {
+    id: "C6-05", notion: "C6",
+    phrase: "Faites le moins d'erreurs ___.", verbe: "possible",
+    choix: ["possible", "possibles"], reponses: ["possible"],
+    regle: "Après « le plus de », « le moins de », « le meilleur »…, « possible » est invariable : il signifie « qu'il est possible ».",
+    source: SOURCES.GR
+  },
+  {
+    id: "C6-06", notion: "C6",
+    phrase: "Nous étudierons toutes les solutions ___.", verbe: "possible",
+    choix: ["possible", "possibles"], reponses: ["possibles"],
+    regle: "Sans « le plus » ou « le moins », « possible » est un adjectif ordinaire et s'accorde : « les solutions possibles ».",
+    source: SOURCES.GR
+  },
+
+  /* ===== C7 — Vingt, cent, mille ===== */
+  {
+    id: "C7-01", notion: "C7",
+    phrase: "Le devis s'élève à quatre-___ euros.", verbe: "vingt",
+    choix: ["vingt", "vingts"], reponses: ["vingts"],
+    regle: "« Vingt » prend un « s » quand il est multiplié (quatre × vingt) et n'est suivi d'aucun autre nombre.",
+    source: SOURCES.AF
+  },
+  {
+    id: "C7-02", notion: "C7",
+    phrase: "Nous comptons quatre-___-cinq inscrits.", verbe: "vingt",
+    choix: ["vingt", "vingts"], reponses: ["vingt"],
+    regle: "Suivi d'un autre nombre (cinq), « vingt » ne prend pas de « s » : « quatre-vingt-cinq ».",
+    source: SOURCES.AF
+  },
+  {
+    id: "C7-03", notion: "C7",
+    phrase: "La salle compte deux ___ places.", verbe: "cent",
+    choix: ["cent", "cents"], reponses: ["cents"],
+    regle: "« Cent » multiplié et non suivi d'un autre nombre prend un « s » : « deux cents ».",
+    source: SOURCES.AF
+  },
+  {
+    id: "C7-04", notion: "C7",
+    phrase: "Le budget est de trois ___ cinquante euros.", verbe: "cent",
+    choix: ["cent", "cents"], reponses: ["cent"],
+    regle: "Suivi d'un autre nombre (cinquante), « cent » reste invariable : « trois cent cinquante ».",
+    piege: "Depuis les rectifications de 1990, on peut aussi relier tous les nombres par des traits d'union : « trois-cent-cinquante ».",
+    source: SOURCES.AF
+  },
+  {
+    id: "C7-05", notion: "C7",
+    phrase: "Le salon a accueilli deux ___ visiteurs.", verbe: "mille",
+    choix: ["mille", "milles"], reponses: ["mille"],
+    regle: "« Mille » (le nombre) est toujours invariable.",
+    piege: "« Un mille » (unité de distance marine) est un nom et prend un « s » au pluriel, mais ce n'est pas le même mot.",
+    source: SOURCES.AF
+  },
+  {
+    id: "C7-06", notion: "C7",
+    phrase: "Reportez-vous à la page deux ___ du rapport.", verbe: "cent",
+    choix: ["cent", "cents"], reponses: ["cent"],
+    regle: "Quand le nombre indique un rang (= deux-centième page), « cent » et « vingt » restent invariables : « page deux cent ».",
+    source: SOURCES.GR
+  },
+
+  /* ===== D3 — Passé simple (-ai) ou imparfait (-ais) ===== */
+  {
+    id: "D3-01", notion: "D3",
+    phrase: "Chaque lundi, je ___ le planning de la semaine.", verbe: "préparer",
+    choix: ["préparai", "préparais"], reponses: ["préparais"],
+    regle: "Une habitude passée (« chaque lundi ») s'exprime à l'imparfait : « je préparais ».",
+    piege: "Astuce : passe à « il ». « Il préparait » (imparfait) convient, pas « il prépara » → -ais.",
+    source: SOURCES.BC
+  },
+  {
+    id: "D3-02", notion: "D3",
+    phrase: "Soudain, je ___ l'erreur dans le tableau.", verbe: "remarquer",
+    choix: ["remarquai", "remarquais"], reponses: ["remarquai"],
+    regle: "Une action brève et soudaine dans un récit se met au passé simple : « je remarquai ».",
+    piege: "Astuce : « Soudain, il remarqua » (passé simple) → -ai.",
+    source: SOURCES.BC
+  },
+  {
+    id: "D3-03", notion: "D3",
+    phrase: "Autrefois, je ___ tous mes rapports à la main.", verbe: "rédiger",
+    choix: ["rédigeai", "rédigeais"], reponses: ["rédigeais"],
+    regle: "« Autrefois » marque une habitude : imparfait, « je rédigeais ».",
+    source: SOURCES.BC
+  },
+  {
+    id: "D3-04", notion: "D3",
+    phrase: "Ce jour-là, je ___ le contrat puis je partis.", verbe: "signer",
+    choix: ["signai", "signais"], reponses: ["signai"],
+    regle: "Deux actions successives et ponctuelles dans un récit (« puis je partis ») : passé simple, « je signai ».",
+    source: SOURCES.BC
+  },
+  {
+    id: "D3-05", notion: "D3",
+    phrase: "Pendant que je ___ mes mails, le téléphone sonna.", verbe: "consulter",
+    choix: ["consultai", "consultais"], reponses: ["consultais"],
+    regle: "L'action en cours (« pendant que ») est à l'imparfait ; l'action qui l'interrompt (« sonna ») au passé simple.",
+    source: SOURCES.BC
+  },
+  {
+    id: "D3-06", notion: "D3",
+    phrase: "Tout à coup, je ___ que le fichier avait disparu.", verbe: "constater",
+    choix: ["constatai", "constatais"], reponses: ["constatai"],
+    regle: "« Tout à coup » introduit une action soudaine : passé simple, « je constatai ».",
+    source: SOURCES.BC
+  },
+
+  /* ===== D4 — Impératif ===== */
+  {
+    id: "D4-01", notion: "D4",
+    phrase: "___-moi le fichier dès que possible.", verbe: "envoyer (impératif, tu)",
+    choix: ["Envoie", "Envoies", "Envoi"], reponses: ["Envoie"],
+    regle: "À l'impératif, les verbes en -er ne prennent pas de « s » à la 2ᵉ personne du singulier : « envoie ».",
+    piege: "« Envoi » est un nom (un envoi).",
+    source: SOURCES.BC
+  },
+  {
+    id: "D4-02", notion: "D4",
+    phrase: "N'hésite pas : ___-y dès demain.", verbe: "aller (impératif, tu)",
+    choix: ["va", "vas"], reponses: ["vas"],
+    regle: "Devant « y » ou « en », on ajoute un « s » pour faciliter la prononciation : « vas-y ».",
+    source: SOURCES.BC
+  },
+  {
+    id: "D4-03", notion: "D4",
+    phrase: "___ le rapport avant midi.", verbe: "finir (impératif, tu)",
+    choix: ["Finis", "Finit", "Fini"], reponses: ["Finis"],
+    regle: "Les verbes qui ne sont pas en -er gardent le « s » à l'impératif : « finis, prends, fais ».",
+    source: SOURCES.BC
+  },
+  {
+    id: "D4-04", notion: "D4",
+    phrase: "Des exemples ? ___-en deux ou trois.", verbe: "donner (impératif, tu)",
+    choix: ["Donne", "Donnes"], reponses: ["Donnes"],
+    regle: "Devant « en », le verbe en -er prend un « s » : « donnes-en ».",
+    source: SOURCES.BC
+  },
+  {
+    id: "D4-05", notion: "D4",
+    phrase: "___ la pièce jointe et dis-moi ce que tu en penses.", verbe: "ouvrir (impératif, tu)",
+    choix: ["Ouvre", "Ouvres"], reponses: ["Ouvre"],
+    regle: "Ouvrir, offrir, cueillir, souffrir se conjuguent comme les verbes en -er à l'impératif : pas de « s » (« ouvre »).",
+    source: SOURCES.BC
+  },
+  {
+    id: "D4-06", notion: "D4",
+    phrase: "___ un peu de patience, la réponse arrive.", verbe: "avoir (impératif, tu)",
+    choix: ["Aie", "Aies", "Ai"], reponses: ["Aie"],
+    regle: "L'impératif d'« avoir » est « aie, ayons, ayez » (sans « s »).",
+    source: SOURCES.BC
+  },
+
+  /* ===== D5 — Présent des verbes pièges ===== */
+  {
+    id: "D5-01", notion: "D5",
+    phrase: "Je ___ ce problème aujourd'hui.", verbe: "résoudre (présent)",
+    choix: ["résous", "résoud", "résouds"], reponses: ["résous"],
+    regle: "Les verbes en -soudre perdent le « d » au présent : je résous, il résout.",
+    source: SOURCES.BC
+  },
+  {
+    id: "D5-02", notion: "D5",
+    phrase: "Il ___ le client demain matin.", verbe: "rappeler (présent)",
+    choix: ["rappelle", "rappele", "rapelle"], reponses: ["rappelle"],
+    regle: "« Appeler » et ses dérivés doublent le « l » devant un « e » muet : il rappelle. Et « rappeler » prend deux « p ».",
+    source: SOURCES.BC
+  },
+  {
+    id: "D5-03", notion: "D5",
+    phrase: "Nous ___ le projet lundi.", verbe: "commencer (présent)",
+    choix: ["commençons", "commencons"], reponses: ["commençons"],
+    regle: "Devant « a » ou « o », le « c » prend une cédille pour garder le son [s] : nous commençons.",
+    source: SOURCES.BC
+  },
+  {
+    id: "D5-04", notion: "D5",
+    phrase: "La société ___ ses fournisseurs à trente jours.", verbe: "payer (présent)",
+    choix: ["paie", "paye", "paies"], reponses: ["paie", "paye"],
+    regle: "Les deux sont corrects : les verbes en -ayer peuvent garder le « y » ou le changer en « i » devant un « e » muet (il paie / il paye).",
+    source: SOURCES.BC
+  },
+  {
+    id: "D5-05", notion: "D5",
+    phrase: "Je ___ toujours une copie du mail.", verbe: "joindre (présent)",
+    choix: ["joins", "joint", "joinds"], reponses: ["joins"],
+    regle: "Les verbes en -indre perdent le « d » au présent : je joins, il joint.",
+    source: SOURCES.BC
+  },
+  {
+    id: "D5-06", notion: "D5",
+    phrase: "Ce rapport ___ une situation difficile.", verbe: "peindre (présent)",
+    choix: ["peint", "peind", "peins"], reponses: ["peint"],
+    regle: "Verbe en -indre : pas de « d » au présent. À la 3ᵉ personne : il peint.",
+    source: SOURCES.BC
+  },
+
+  /* ===== D6 — Futur et conditionnel des irréguliers ===== */
+  {
+    id: "D6-01", notion: "D6",
+    phrase: "Je vous ___ le dossier lundi.", verbe: "envoyer (futur)",
+    choix: ["enverrai", "envoierai", "envoyerai"], reponses: ["enverrai"],
+    regle: "Le futur d'« envoyer » est irrégulier : j'enverrai, nous enverrons.",
+    source: SOURCES.BC
+  },
+  {
+    id: "D6-02", notion: "D6",
+    phrase: "Nous ___ pour attraper le dernier train.", verbe: "courir (futur)",
+    choix: ["courrons", "courerons", "coururons"], reponses: ["courrons"],
+    regle: "Au futur, « courir » prend deux « r » : nous courrons (on entend les deux « r »).",
+    source: SOURCES.BC
+  },
+  {
+    id: "D6-03", notion: "D6",
+    phrase: "Si nous en avions les moyens, nous ___ ce logiciel.", verbe: "acquérir (conditionnel)",
+    choix: ["acquerrions", "acquéririons", "aquerrions"], reponses: ["acquerrions"],
+    regle: "Futur et conditionnel d'« acquérir » : radical « acquerr- » (sans accent, deux « r ») : nous acquerrions.",
+    source: SOURCES.BC
+  },
+  {
+    id: "D6-04", notion: "D6",
+    phrase: "Vous ___ notre réponse demain.", verbe: "recevoir (futur)",
+    choix: ["recevrez", "receverez", "recevrerez"], reponses: ["recevrez"],
+    regle: "Futur de « recevoir » : radical « recevr- » : vous recevrez.",
+    source: SOURCES.BC
+  },
+  {
+    id: "D6-05", notion: "D6",
+    phrase: "Nous ___ cela à la prochaine réunion.", verbe: "voir (futur)",
+    choix: ["verrons", "voirons", "voierons"], reponses: ["verrons"],
+    regle: "Futur de « voir » : radical « verr- » : nous verrons.",
+    source: SOURCES.BC
+  },
+  {
+    id: "D6-06", notion: "D6",
+    phrase: "Nous ___ un compte rendu demain.", verbe: "faire (futur)",
+    choix: ["ferons", "fairons", "ferrons"], reponses: ["ferons"],
+    regle: "Futur de « faire » : radical « fer- » : nous ferons.",
+    source: SOURCES.BC
+  },
+
+  /* ===== D7 — Auxiliaire être ou avoir ===== */
+  {
+    id: "D7-01", notion: "D7",
+    phrase: "Il ___ passé à mon bureau ce matin.", verbe: "être ou avoir",
+    choix: ["est", "a"], reponses: ["est"],
+    regle: "Sans complément d'objet direct, « passer » (= se déplacer) se conjugue avec être.",
+    source: SOURCES.BC
+  },
+  {
+    id: "D7-02", notion: "D7",
+    phrase: "Il ___ passé la journée en réunion.", verbe: "être ou avoir",
+    choix: ["est", "a"], reponses: ["a"],
+    regle: "Avec un complément d'objet direct (« la journée »), « passer » se conjugue avec avoir.",
+    source: SOURCES.BC
+  },
+  {
+    id: "D7-03", notion: "D7",
+    phrase: "Elle ___ sorti les dossiers de l'armoire.", verbe: "être ou avoir",
+    choix: ["est", "a"], reponses: ["a"],
+    regle: "« Sortir les dossiers » : complément d'objet direct, donc auxiliaire avoir (et pas d'accord, le complément est après).",
+    source: SOURCES.BC
+  },
+  {
+    id: "D7-04", notion: "D7",
+    phrase: "Elle ___ sortie déjeuner à midi.", verbe: "être ou avoir",
+    choix: ["est", "a"], reponses: ["est"],
+    regle: "Sans complément d'objet direct, « sortir » se conjugue avec être (et s'accorde avec le sujet).",
+    source: SOURCES.BC
+  },
+  {
+    id: "D7-05", notion: "D7",
+    phrase: "Nous ___ monté les cartons au deuxième étage.", verbe: "être ou avoir",
+    choix: ["sommes", "avons"], reponses: ["avons"],
+    regle: "« Monter les cartons » : complément d'objet direct, donc auxiliaire avoir.",
+    piege: "Même logique pour monter, descendre, rentrer, retourner, passer, sortir.",
+    source: SOURCES.BC
+  },
+  {
+    id: "D7-06", notion: "D7",
+    phrase: "Les ventes ___ augmenté de 10 %.", verbe: "être ou avoir",
+    choix: ["sont", "ont"], reponses: ["ont"],
+    regle: "« Augmenter » se conjugue avec avoir : « les ventes ont augmenté ».",
+    source: SOURCES.BC
+  },
+
+  /* ===== E2 — Après que + indicatif ===== */
+  {
+    id: "E2-01", notion: "E2",
+    phrase: "Après que nous ___ signé, le projet a démarré.", verbe: "avoir",
+    choix: ["avons", "ayons"], reponses: ["avons"],
+    regle: "« Après que » est suivi de l'indicatif : l'action a réellement eu lieu.",
+    piege: "« Après que nous ayons » est très répandu, mais fautif.",
+    source: SOURCES.AF
+  },
+  {
+    id: "E2-02", notion: "E2",
+    phrase: "Après que vous ___ parti, le client a appelé.", verbe: "être",
+    choix: ["étiez", "soyez"], reponses: ["étiez"],
+    regle: "« Après que » + indicatif : ici le plus-que-parfait, « vous étiez parti ».",
+    source: SOURCES.AF
+  },
+  {
+    id: "E2-03", notion: "E2",
+    phrase: "Avant que vous ___, pensez à fermer le dossier.", verbe: "partir",
+    choix: ["partez", "partiez"], reponses: ["partiez"],
+    regle: "À l'inverse, « avant que » est suivi du subjonctif : l'action n'a pas encore eu lieu.",
+    source: SOURCES.AF
+  },
+  {
+    id: "E2-04", notion: "E2",
+    phrase: "Après qu'il ___ terminé sa présentation, nous voterons.", verbe: "avoir",
+    choix: ["aura", "ait"], reponses: ["aura"],
+    regle: "« Après que » + indicatif. Pour une action future, on emploie le futur antérieur : « après qu'il aura terminé ».",
+    source: SOURCES.AF
+  },
+  {
+    id: "E2-05", notion: "E2",
+    phrase: "Je vous rappellerai après que la direction ___ statué.", verbe: "avoir",
+    choix: ["aura", "ait"], reponses: ["aura"],
+    regle: "Action future et accomplie : « après que » + futur antérieur, « aura statué ».",
+    source: SOURCES.AF
+  },
+  {
+    id: "E2-06", notion: "E2",
+    phrase: "Avant que la direction ___ statué, rien ne sera signé.", verbe: "avoir",
+    choix: ["aura", "ait"], reponses: ["ait"],
+    regle: "« Avant que » + subjonctif : « avant que la direction ait statué ».",
+    source: SOURCES.AF
+  },
+
+  /* ===== E4 — Conditionnel de politesse ===== */
+  {
+    id: "E4-01", notion: "E4",
+    phrase: "___-vous me transmettre le document ?", verbe: "pouvoir (conditionnel)",
+    choix: ["Pourriez", "Pouriez", "Pourrier"], reponses: ["Pourriez"],
+    regle: "Conditionnel de « pouvoir » : radical « pourr- » (deux « r ») + terminaison « -iez » : pourriez.",
+    source: SOURCES.BC
+  },
+  {
+    id: "E4-02", notion: "E4",
+    phrase: "J'___ avoir votre avis sur ce point.", verbe: "aimer (conditionnel)",
+    choix: ["aimerais", "aimerai"], reponses: ["aimerais"],
+    regle: "Un souhait formulé poliment se met au conditionnel : « j'aimerais » (-rais).",
+    piege: "Astuce : « nous aimerions » (conditionnel) convient, pas « nous aimerons » → -rais.",
+    source: SOURCES.BC
+  },
+  {
+    id: "E4-03", notion: "E4",
+    phrase: "___-vous l'amabilité de me rappeler ?", verbe: "avoir (conditionnel)",
+    choix: ["Auriez", "Auriiez", "Aurriez"], reponses: ["Auriez"],
+    regle: "Conditionnel d'« avoir » : radical « aur- » (un seul « r ») + « -iez » : auriez.",
+    source: SOURCES.BC
+  },
+  {
+    id: "E4-04", notion: "E4",
+    phrase: "Nous ___ savoir si l'offre est toujours valable.", verbe: "souhaiter (conditionnel)",
+    choix: ["souhaiterions", "souhaiterons"], reponses: ["souhaiterions"],
+    regle: "Demande polie : conditionnel, terminaison « -rions » à la 1ʳᵉ personne du pluriel.",
+    source: SOURCES.BC
+  },
+  {
+    id: "E4-05", notion: "E4",
+    phrase: "___-il possible de décaler la réunion ?", verbe: "être (conditionnel)",
+    choix: ["Serait", "Serais", "Serai"], reponses: ["Serait"],
+    regle: "Le sujet est « il » : 3ᵉ personne du singulier, terminaison « -ait » : serait.",
+    source: SOURCES.BC
+  },
+  {
+    id: "E4-06", notion: "E4",
+    phrase: "___-vous disponible jeudi après-midi ?", verbe: "être (conditionnel)",
+    choix: ["Seriez", "Seriiez", "Sériez"], reponses: ["Seriez"],
+    regle: "Conditionnel d'« être » : radical « ser- » + « -iez » : seriez.",
+    source: SOURCES.BC
+  },
+
+  /* ===== E5 — Concordance des temps ===== */
+  {
+    id: "E5-01", notion: "E5",
+    phrase: "Il a dit qu'il ___ le lendemain.", verbe: "venir",
+    choix: ["viendrait", "viendra", "vient"], reponses: ["viendrait"],
+    regle: "Quand le verbe principal est au passé (« a dit »), un futur vu du passé s'exprime au conditionnel : « il viendrait ».",
+    source: SOURCES.GR
+  },
+  {
+    id: "E5-02", notion: "E5",
+    phrase: "Elle m'a assuré qu'elle ___ envoyé le dossier la veille.", verbe: "avoir",
+    choix: ["avait", "a", "aura"], reponses: ["avait"],
+    regle: "Une action antérieure à un moment passé s'exprime au plus-que-parfait : « elle avait envoyé ».",
+    source: SOURCES.GR
+  },
+  {
+    id: "E5-03", notion: "E5",
+    phrase: "Je pensais qu'il ___ déjà parti.", verbe: "être",
+    choix: ["était", "est", "soit"], reponses: ["était"],
+    regle: "Verbe principal au passé (« je pensais ») : l'action déjà accomplie se met au plus-que-parfait, « il était parti ».",
+    source: SOURCES.GR
+  },
+  {
+    id: "E5-04", notion: "E5",
+    phrase: "Le client voulait que nous ___ le contrat.", verbe: "modifier",
+    choix: ["modifiions", "modifions", "modifierions"], reponses: ["modifiions"],
+    regle: "« Vouloir que » + subjonctif. Dans l'usage courant, on emploie le subjonctif présent même après un passé : « que nous modifiions » (avec deux « i »).",
+    piege: "Le subjonctif imparfait (« que nous modifiassions ») est réservé à la langue littéraire.",
+    source: SOURCES.GR
+  },
+  {
+    id: "E5-05", notion: "E5",
+    phrase: "Il m'a demandé si je ___ disponible la semaine suivante.", verbe: "être",
+    choix: ["serais", "serai", "suis"], reponses: ["serais"],
+    regle: "Futur vu du passé (« il m'a demandé… la semaine suivante ») : conditionnel, « je serais ».",
+    source: SOURCES.GR
+  },
+  {
+    id: "E5-06", notion: "E5",
+    phrase: "Elle a expliqué qu'elle ___ malade ce jour-là.", verbe: "être",
+    choix: ["était", "est", "sera"], reponses: ["était"],
+    regle: "Fait simultané à un moment passé (« ce jour-là ») : imparfait, « elle était ».",
+    source: SOURCES.GR
+  },
+
+  /* ===== E6 — Espérer, penser, croire ===== */
+  {
+    id: "E6-01", notion: "E6",
+    phrase: "J'espère que vous ___ bien.", verbe: "aller",
+    choix: ["allez", "alliez"], reponses: ["allez"],
+    regle: "« Espérer que », à la forme affirmative, est suivi de l'indicatif : « j'espère que vous allez bien ».",
+    source: SOURCES.AF
+  },
+  {
+    id: "E6-02", notion: "E6",
+    phrase: "J'espère que vous ___ venir à la réunion.", verbe: "pouvoir",
+    choix: ["pourrez", "puissiez"], reponses: ["pourrez"],
+    regle: "« Espérer que » + indicatif (ici le futur) : « vous pourrez ».",
+    piege: "C'est « souhaiter que » qui demande le subjonctif, pas « espérer que ».",
+    source: SOURCES.AF
+  },
+  {
+    id: "E6-03", notion: "E6",
+    phrase: "Je souhaite que vous ___ venir à la réunion.", verbe: "pouvoir",
+    choix: ["pourrez", "puissiez"], reponses: ["puissiez"],
+    regle: "« Souhaiter que » est suivi du subjonctif : « que vous puissiez ».",
+    source: SOURCES.BC
+  },
+  {
+    id: "E6-04", notion: "E6",
+    phrase: "Je pense que c'___ la meilleure solution.", verbe: "être",
+    choix: ["est", "soit"], reponses: ["est"],
+    regle: "« Penser que » à la forme affirmative est suivi de l'indicatif.",
+    source: SOURCES.GR
+  },
+  {
+    id: "E6-05", notion: "E6",
+    phrase: "Je crois que le client ___ raison.", verbe: "avoir",
+    choix: ["a", "ait"], reponses: ["a"],
+    regle: "« Croire que » à la forme affirmative est suivi de l'indicatif : « il a raison ».",
+    source: SOURCES.GR
+  },
+  {
+    id: "E6-06", notion: "E6",
+    phrase: "Il me semble que le dossier ___ complet.", verbe: "être",
+    choix: ["est", "soit"], reponses: ["est"],
+    regle: "« Il me semble que » (avec « me ») est suivi de l'indicatif : on exprime une opinion assez sûre.",
+    source: SOURCES.GR
   }
 ];
