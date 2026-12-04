@@ -1,0 +1,10 @@
+# Seuls les fichiers de l'application sont publiés.
+# Les notes du projet (CLAUDE.md, connaissance/, action/, instruction/, .claude/…) restent privées, sur cet ordinateur.
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/manifest.webmanifest
+!/css/
+!/js/
+!/icons/
